@@ -1,0 +1,12 @@
+<template>
+  <div>
+    <a
+      class="skip-link"
+      href="#main-content"
+    >
+      Skip to main content
+    </a>
+
+    <NuxtPage />
+  </div>
+</template>
